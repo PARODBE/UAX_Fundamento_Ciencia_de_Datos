@@ -4,12 +4,12 @@ Proyecto de análisis de datos sobre lesión hepática inducida por fármacos (D
 
 ## Estructura del informe
 
-3. **Comprensión de los datos y análisis exploratorio:** evaluación de la fuente, resumen univariante, comparaciones bivariantes, correlaciones, calidad de los datos y valores extremos.  
-4. **Regresión lineal:** modelado de MolLogP.  
-5. **Regresión logística:** clasificación DILI.  
-6. **Análisis de conglomerados:** perfiles moleculares mediante PCA y K-means; DILI se utiliza después para describir la composición de los grupos.  
-7. **Discusión.**  
-8. **Conclusiones.**
+**Fase 1: Definición del proyecto y del conjunto de datos**
+**Fase 2: Organización y entendimiento de los datos**
+**Fase 3: Análisis exploratorio**  
+**Fase 4: Regresión lineal**
+**Fase 5: Regresión logística**
+**Fase 6: Análisis de conglomerados** 
 
 ## Cuadernillos
 
