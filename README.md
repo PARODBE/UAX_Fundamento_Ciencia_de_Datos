@@ -5,10 +5,15 @@ Proyecto de análisis de datos sobre lesión hepática inducida por fármacos (D
 ## Estructura del informe
 
 **Fase 1: Definición del proyecto y del conjunto de datos**
+
 **Fase 2: Organización y entendimiento de los datos**
+
 **Fase 3: Análisis exploratorio**  
+
 **Fase 4: Regresión lineal**
+
 **Fase 5: Regresión logística**
+
 **Fase 6: Análisis de conglomerados** 
 
 ## Cuadernillos
