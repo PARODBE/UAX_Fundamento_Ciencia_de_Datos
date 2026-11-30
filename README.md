@@ -5,15 +5,15 @@ Proyecto de análisis de datos sobre lesión hepática inducida por fármacos (D
 ## Estructura del informe
 
 3. **Comprensión de los datos y análisis exploratorio:** evaluación de la fuente, resumen univariante, comparaciones bivariantes, correlaciones, calidad de los datos y valores extremos.  
-4. **Análisis de conglomerados:** PCA y K-means para describir perfiles fisicoquímicos; DILI se utiliza después para describir la composición de los grupos.  
-5. **Regresión lineal:** modelado de MolLogP.  
-6. **Regresión logística:** clasificación DILI.  
+4. **Regresión lineal:** modelado de MolLogP.  
+5. **Regresión logística:** clasificación DILI.  
+6. **Análisis de conglomerados:** perfiles moleculares mediante PCA y K-means; DILI se utiliza después para describir la composición de los grupos.  
 7. **Discusión.**  
 8. **Conclusiones.**
 
-## Notebooks
+## Cuadernillos
 
-Los notebooks siguen la numeración del informe: Fase 2 organización, Fase 3 análisis exploratorio, Fase 4 conglomerados, Fase 5 regresión lineal y Fase 6 regresión logística. [Índice y accesos a Google Colab](Notebooks/README.md).
+Los cuadernillos siguen la secuencia de la plantilla y la numeración de las fases: Fase 2, organización de datos; Fase 3, análisis exploratorio; Fase 4, regresión lineal; Fase 5, regresión logística; y Fase 6, conglomerados al final. [Índice y accesos a Google Colab](Notebooks/README.md).
 
 ## Datos
 
